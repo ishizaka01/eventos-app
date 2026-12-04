@@ -15,9 +15,7 @@ Projeto do Trabalho Final de Frameworks Web II - UNILAVRAS (Prof. João Marcelo 
 | Item | Link |
 |---|---|
 | Repositório | https://github.com/ishizaka01/eventos-app |
-| Vídeo de demonstração | COLE_AQUI_O_LINK_DO_VIDEO |
-| Deploy do back-end (Swagger) | COLE_AQUI_O_LINK_DO_DEPLOY_OU_REMOVA_ESTA_LINHA |
-| Deploy do front-end | COLE_AQUI_O_LINK_DO_DEPLOY_OU_REMOVA_ESTA_LINHA |
+| Vídeo de demonstração | https://youtu.be/1_hUGM21rqc |
 
 ## Tecnologias
 
