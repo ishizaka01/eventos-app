@@ -1,0 +1,13 @@
+# Java / Maven
+backend/target/
+backend/data/*.mv.db
+backend/data/*.trace.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
