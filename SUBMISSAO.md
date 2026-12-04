@@ -3,4 +3,4 @@
 Aluno: Henrique Candido Ishizaka
 
 - Link do repositório no GitHub: https://github.com/ishizaka01/eventos-app
-- Link do vídeo de demonstração (Drive/YouTube): COLE_AQUI_O_LINK_DO_VIDEO
+- Link do vídeo de demonstração (Drive/YouTube): https://youtu.be/1_hUGM21rqc
